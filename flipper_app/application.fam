@@ -1,0 +1,13 @@
+App(
+    appid="esp_wifi_analyzer",
+    name="[ESP32] WiFi Analyzer",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="wifi_analyzer_app",
+    requires=["gui", "storage", "notification"],
+    stack_size=4 * 1024,
+    fap_category="GPIO/ESP",
+    fap_icon="icon.png",
+    fap_version="1.0",
+    fap_author="AdamKrasinski047",
+    fap_description="Passive WiFi analyzer (list, channel graph, radar, signal hunter, SD logging) for the ESP32-S2 WiFi Dev Board",
+)

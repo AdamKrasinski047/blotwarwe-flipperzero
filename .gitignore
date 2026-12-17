@@ -1,0 +1,7 @@
+flipper_app/dist/
+esp32_firmware/.pio/
+.vscode/
+flipper_app/.vscode/
+flipper_app/.clang-format
+flipper_app/.editorconfig
+flipper_app/.gitignore
